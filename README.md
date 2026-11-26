@@ -13,7 +13,7 @@ This repository features tools, agents, and samples that demonstrate Knowledge C
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo do Open Knowledge Format): **https://inematds.github.io/okf/guia/**
+Guia completo (landing + passo a passo do Open Knowledge Format): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 
 ## Getting Started
