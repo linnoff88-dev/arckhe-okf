@@ -136,14 +136,14 @@
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
-  <h2>Um formato, não uma plataforma</h2>
-  <p class="sub">O repositório <em>knowledge-catalog</em> gira em torno da especificação OKF. O agente de referência e o visualizador existem só para tornar o formato tangível nas duas pontas: quem produz e quem consome. Nada aqui é produto oficial do Google.</p>
+  <h2>Um formato, nêo uma plataforma</h2>
+  <p class="sub">O repositório <em>knowledge-catalog</em> gira em torno da especificaçêo OKF. O agente de referência e o visualizador existem só para tornar o formato tangível nas duas pontas: quem produz e quem consome. Nada aqui é produto oficial do Google.</p>
   <div class="grid g3">
     <div class="card"><h3>📄 Markdown + frontmatter</h3><p>Cada conceito é um arquivo <code>.md</code>: YAML no topo para o que se filtra e indexa, corpo livre para a prosa, o schema e as queries que humanos e LLMs realmente leem.</p></div>
     <div class="card"><h3>🔀 Versionável em git</h3><p>Um bundle é um diretório. Pull request, diff linha a linha, blame e review funcionam de graça — curar conhecimento vira atividade normal de engenharia.</p></div>
     <div class="card"><h3>🔓 Vendor-neutral</h3><p>Qualquer um produz (humano, agente ADK/LangChain, export de Dataplex, Unity Catalog, Collibra) e qualquer um consome (Obsidian, MkDocs, um LLM, um índice de busca).</p></div>
-    <div class="card"><h3>🧭 Divulgação progressiva</h3><p><code>index.md</code> por diretório deixa o agente navegar a hierarquia um nível por vez, em vez de carregar o bundle inteiro no contexto.</p></div>
-    <div class="card"><h3>🕸️ Grafo, não só árvore</h3><p>Links markdown normais entre conceitos expressam relações mais ricas do que o pai/filho implícito no diretório.</p></div>
+    <div class="card"><h3>🧭 Divulgaçêo progressiva</h3><p><code>index.md</code> por diretório deixa o agente navegar a hierarquia um nível por vez, em vez de carregar o bundle inteiro no contexto.</p></div>
+    <div class="card"><h3>🕸️ Grafo, nêo só árvore</h3><p>Links markdown normais entre conceitos expressam relações mais ricas do que o pai/filho implícito no diretório.</p></div>
     <div class="card"><h3>🔎 Confiança de primeira classe</h3><p>v0.2 põe no frontmatter de onde veio (<code>sources</code>), quem produziu e conferiu (<code>generated</code>, <code>verified</code>) e se ainda vale (<code>status</code>, <code>stale_after</code>).</p></div>
   </div>
 </div></section>
@@ -151,7 +151,7 @@
 <section id="formato"><div class="wrap">
   <span class="chip">Formato</span>
   <h2>Bundle, conceito, frontmatter</h2>
-  <p class="sub">Um <strong>bundle</strong> é a unidade de distribuição: uma árvore de diretórios organizada como o domínio pedir. Todo <code>.md</code> não-reservado é um <strong>conceito</strong>; o <strong>concept ID</strong> é o caminho do arquivo sem o <code>.md</code>. Só dois nomes são reservados: <code>index.md</code> (listagem do diretório) e <code>log.md</code> (histórico de atualizações).</p>
+  <p class="sub">Um <strong>bundle</strong> é a unidade de distribuiçêo: uma árvore de diretórios organizada como o domínio pedir. Todo <code>.md</code> nêo-reservado é um <strong>conceito</strong>; o <strong>concept ID</strong> é o caminho do arquivo sem o <code>.md</code>. Só dois nomes sêo reservados: <code>index.md</code> (listagem do diretório) e <code>log.md</code> (histórico de atualizações).</p>
 
   <div class="grid g2">
     <div class="card">
@@ -189,17 +189,17 @@ path/to/bundle/
   <h3 style="margin-top:34px;font-size:1.1rem">Campos do frontmatter</h3>
   <table class="f">
     <tr><th>Família</th><th>Campos</th><th>Para quê</th></tr>
-    <tr><td>Identidade</td><td><code>type</code> (obrigatório), <code>title</code>, <code>description</code>, <code>resource</code>, <code>tags</code></td><td>Roteamento, filtro e apresentação. Tipos não são registrados centralmente; consumidores toleram tipos desconhecidos.</td></tr>
-    <tr><td>Proveniência</td><td><code>sources</code> (com <code>author</code>, <code>usage_count</code>, <code>last_modified</code>, <code>usage_window</code>)</td><td>De onde a afirmação veio. OKF registra os <em>sinais de credibilidade</em>, não um veredito.</td></tr>
-    <tr><td>Confiança</td><td><code>generated</code>, <code>verified</code></td><td>Quem produziu e quem confirmou. Daí o consumidor deriva a trust tier: não verificado, confirmado por máquina, revisado por humano.</td></tr>
+    <tr><td>Identidade</td><td><code>type</code> (obrigatório), <code>title</code>, <code>description</code>, <code>resource</code>, <code>tags</code></td><td>Roteamento, filtro e apresentaçêo. Tipos nêo sêo registrados centralmente; consumidores toleram tipos desconhecidos.</td></tr>
+    <tr><td>Proveniência</td><td><code>sources</code> (com <code>author</code>, <code>usage_count</code>, <code>last_modified</code>, <code>usage_window</code>)</td><td>De onde a afirmaçêo veio. OKF registra os <em>sinais de credibilidade</em>, nêo um veredito.</td></tr>
+    <tr><td>Confiança</td><td><code>generated</code>, <code>verified</code></td><td>Quem produziu e quem confirmou. Daí o consumidor deriva a trust tier: nêo verificado, confirmado por máquina, revisado por humano.</td></tr>
     <tr><td>Ciclo de vida</td><td><code>status</code> (<code>draft</code>/<code>stable</code>/<code>deprecated</code>), <code>stale_after</code></td><td>Se o conceito ainda está atual. Ausente <code>status</code> ⇒ <code>stable</code>.</td></tr>
-    <tr><td>Computação</td><td><code>runtime</code>, <code>parameters</code>, <code>computation</code>, <code>executor</code>, <code>attester</code></td><td>Só no tipo <code>Attested Computation</code> (§10).</td></tr>
+    <tr><td>Computaçêo</td><td><code>runtime</code>, <code>parameters</code>, <code>computation</code>, <code>executor</code>, <code>attester</code></td><td>Só no tipo <code>Attested Computation</code> (§10).</td></tr>
   </table>
-  <p class="sub" style="margin-top:20px">Produtores podem incluir quaisquer chaves extras; consumidores <strong>devem</strong> preservar chaves desconhecidas e <strong>não podem</strong> rejeitar um bundle por campo opcional ausente, tipo desconhecido, link quebrado ou <code>index.md</code> faltando.</p>
+  <p class="sub" style="margin-top:20px">Produtores podem incluir quaisquer chaves extras; consumidores <strong>devem</strong> preservar chaves desconhecidas e <strong>nêo podem</strong> rejeitar um bundle por campo opcional ausente, tipo desconhecido, link quebrado ou <code>index.md</code> faltando.</p>
 
   <div class="card" style="margin-top:8px">
     <h3>🧾 Attested Computation — a novidade da v0.2</h3>
-    <p>Proveniência responde “de onde veio esse número”; <strong>atestação</strong> responde “ele foi produzido do jeito que mandamos?”. Uma computação sancionada vira um conceito próprio (<code>type: Attested Computation</code>) com <code>runtime</code> (bigquery, dbt, python, Looker…) definindo o que os <code>parameters</code> significam, um <code>executor</code> que roda e devolve um <em>receipt</em>, e um <code>attester</code> — código determinístico, sem LLM — que inspeciona o receipt e dá o veredito. Métrica, dashboard e relatório apenas linkam para ela. OKF guarda a computação e o meio de checá-la; não executa nada.</p>
+    <p>Proveniência responde “de onde veio esse número”; <strong>atestaçêo</strong> responde “ele foi produzido do jeito que mandamos?”. Uma computaçêo sancionada vira um conceito próprio (<code>type: Attested Computation</code>) com <code>runtime</code> (bigquery, dbt, python, Looker…) definindo o que os <code>parameters</code> significam, um <code>executor</code> que roda e devolve um <em>receipt</em>, e um <code>attester</code> — código determinístico, sem LLM — que inspeciona o receipt e dá o veredito. Métrica, dashboard e relatório apenas linkam para ela. OKF guarda a computaçêo e o meio de checá-la; nêo executa nada.</p>
   </div>
 </div></section>
 
@@ -216,7 +216,7 @@ path/to/bundle/
   </div>
   <div class="grid g3" style="margin-top:26px">
     <div class="card"><h3>1 · Passada BQ</h3><p>Escreve um doc OKF por conceito que a fonte anuncia, usando só metadados do BigQuery.</p></div>
-    <div class="card"><h3>2 · Passada web</h3><p>O LLM vira crawler: busca os seeds via <code>fetch_url</code>, decide quais links seguir e, por página, enriquece conceitos existentes, cria um <code>references/&lt;slug&gt;</code> ou pula. Teto duro de páginas (<code>--web-max-pages</code>) e filtro de hosts são impostos dentro da ferramenta.</p></div>
+    <div class="card"><h3>2 · Passada web</h3><p>O LLM vira crawler: busca os seeds via <code>fetch_url</code>, decide quais links seguir e, por página, enriquece conceitos existentes, cria um <code>references/&lt;slug&gt;</code> ou pula. Teto duro de páginas (<code>--web-max-pages</code>) e filtro de hosts sêo impostos dentro da ferramenta.</p></div>
     <div class="card"><h3>3 · Consumo</h3><p><code>visualize</code> gera um HTML self-contained: grafo force-directed, painel de detalhe com o markdown renderizado, backlinks “Cited by”, busca e filtro por tipo.</p></div>
   </div>
 </div></section>
@@ -224,10 +224,10 @@ path/to/bundle/
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que precisa estar no lugar</h2>
-  <p class="sub">Só para rodar o agente de referência. Para <em>ler</em> ou <em>escrever</em> OKF à mão, nada disso é necessário — é markdown.</p>
+  <p class="sub">Só para rodar o agente de referência. Para <em>ler</em> ou <em>escrever</em> OKF à mêo, nada disso é necessário — é markdown.</p>
   <div class="grid g3">
     <div class="card"><h3>Python 3.11+</h3><p>O pacote <code>reference-agent</code> vive em <code>okf/</code> e instala em venv.</p><pre><span class="k">python3.13 -m venv .venv</span></pre></div>
-    <div class="card"><h3>BigQuery</h3><p>Datasets públicos são legíveis, mas os bytes lidos são cobrados no seu projeto.</p><pre><span class="k">gcloud auth application-default login</span>
+    <div class="card"><h3>BigQuery</h3><p>Datasets públicos sêo legíveis, mas os bytes lidos sêo cobrados no seu projeto.</p><pre><span class="k">gcloud auth application-default login</span>
 <span class="k">gcloud config set project</span> <span class="s">&lt;id&gt;</span></pre></div>
     <div class="card"><h3>Gemini</h3><p>Via AI Studio ou Vertex AI.</p><pre><span class="k">export</span> GEMINI_API_KEY=<span class="s">...</span>
 <span class="c"># ou Vertex:</span>
@@ -251,7 +251,7 @@ path/to/bundle/
 
   <div class="step"><div class="b">2</div><div>
     <h3>Gerar um bundle a partir de um dataset</h3>
-    <p>Aponte para um dataset BigQuery e uma pasta de saída. Os seeds da passada web são explícitos.</p>
+    <p>Aponte para um dataset BigQuery e uma pasta de saída. Os seeds da passada web sêo explícitos.</p>
 <pre><span class="k">.venv/bin/python -m reference_agent enrich</span> \
     <span class="k">--source</span> bq \
     <span class="k">--dataset</span> <span class="s">&lt;project&gt;.&lt;dataset&gt;</span> \
@@ -297,7 +297,7 @@ path/to/bundle/
   <h2>OKF na prática</h2>
   <p class="sub">Cada <em>sample</em> em <code>okf/samples/</code> traz a receita (seeds + comando <code>enrich</code> exato) e o bundle produzido, versionado em <code>okf/bundles/</code> com o <code>viz.html</code> ao lado.</p>
   <div class="grid g4">
-    <div class="card"><h3>🛒 ga4</h3><p>GA4 Google Merchandise Store — dataset público de e-commerce, semeado com a documentação canônica do GA4 BigQuery Export.</p></div>
+    <div class="card"><h3>🛒 ga4</h3><p>GA4 Google Merchandise Store — dataset público de e-commerce, semeado com a documentaçêo canônica do GA4 BigQuery Export.</p></div>
     <div class="card"><h3>💬 stackoverflow</h3><p>Espelho do Stack Exchange Data Dump. Exercita enriquecimento multi-conceito a partir de páginas de doc transversais.</p></div>
     <div class="card"><h3>₿ crypto_bitcoin</h3><p>Blocos, transações, inputs e outputs do pipeline <code>bitcoin-etl</code>. Exercita relações de chave estrangeira descritas em prosa.</p></div>
     <div class="card"><h3>🏪 acme_retail</h3><p>Bundle sintético que demonstra a v0.2 completa: <code>computations/</code>, <code>attesters/</code> (Python determinístico), métricas, políticas e skills.</p></div>
@@ -313,15 +313,15 @@ path/to/bundle/
   <h2>De v0.1 a v0.2</h2>
   <p class="sub">A v0.2 é quase toda aditiva: chaves opcionais novas, um tipo de conceito novo e um heading convencional novo. Na ausência de todos eles, o documento é um conceito v0.1 comum.</p>
   <div class="phase"><div class="tag">v0.1</div><div class="d"><strong>O núcleo</strong><span>Estrutura de bundle, nomes reservados, <code>type</code> obrigatório, <code>title</code>/<code>description</code>/<code>resource</code>/<code>tags</code>, cross-linking, index, log e conformance permissiva.</span></div></div>
-  <div class="phase"><div class="tag">v0.2 ➕</div><div class="d"><strong>Proveniência, confiança e ciclo de vida</strong><span><code>sources</code> com sinais de credibilidade por fonte, <code>generated</code>, <code>verified</code>, <code>status</code>, <code>stale_after</code>, e a convenção de ator (<code>&lt;produtor&gt;/&lt;versão&gt;</code>, <code>human:&lt;id&gt;</code>, <code>process:&lt;id&gt;</code>).</span></div></div>
+  <div class="phase"><div class="tag">v0.2 ➕</div><div class="d"><strong>Proveniência, confiança e ciclo de vida</strong><span><code>sources</code> com sinais de credibilidade por fonte, <code>generated</code>, <code>verified</code>, <code>status</code>, <code>stale_after</code>, e a convençêo de ator (<code>&lt;produtor&gt;/&lt;versêo&gt;</code>, <code>human:&lt;id&gt;</code>, <code>process:&lt;id&gt;</code>).</span></div></div>
   <div class="phase"><div class="tag">v0.2 ➕</div><div class="d"><strong>Attested Computation</strong><span>Tipo novo com <code>runtime</code>, <code>parameters</code>, <code>computation</code>, <code>executor</code> e <code>attester</code>, mais o heading de corpo <code># Computation</code>.</span></div></div>
-  <div class="phase"><div class="tag">Fora do escopo</div><div class="d"><strong>O que OKF não faz</strong><span>Não define taxonomia fixa de tipos, não prescreve infraestrutura de armazenamento ou consulta, não substitui schemas de domínio (Avro, Protobuf, OpenAPI — só os referencia) e não padroniza o empacotamento do código que executor e attester apontam.</span></div></div>
+  <div class="phase"><div class="tag">Fora do escopo</div><div class="d"><strong>O que OKF nêo faz</strong><span>Nêo define taxonomia fixa de tipos, nêo prescreve infraestrutura de armazenamento ou consulta, nêo substitui schemas de domínio (Avro, Protobuf, OpenAPI — só os referencia) e nêo padroniza o empacotamento do código que executor e attester apontam.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Markdown + YAML</div><div class="pill">Python 3.11+</div><div class="pill">Google ADK · Gemini</div><div class="pill">BigQuery</div><div class="pill">Cytoscape.js</div>
-    <p style="margin-top:18px">OKF · especificação aberta v0.2 — este repositório e seu conteúdo não são um produto oficial do Google ·
+    <p style="margin-top:18px">OKF · especificaçêo aberta v0.2 — este repositório e seu conteúdo nêo sêo um produto oficial do Google ·
       <a href="https://github.com/GoogleCloudPlatform/knowledge-catalog" target="_blank" rel="noopener">GoogleCloudPlatform/knowledge-catalog</a> ·
       <a href="https://inema.club">INEMA.CLUB</a></p>
   </div>
