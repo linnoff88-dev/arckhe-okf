@@ -127,7 +127,7 @@
       <p class="lead">OKF é um formato aberto e vendor-neutral: um bundle é uma árvore de arquivos <code>.md</code> com YAML frontmatter — sem SDK, sem API proprietária, sem lock-in.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md" target="_blank" rel="noopener">Ler a SPEC</a>
+        <a class="btn ghost" href="https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/arckhe-okf/SPEC.md" target="_blank" rel="noopener">Ler a SPEC</a>
       </div>
     </div>
     <figure><img src="assets/hero.png" alt="Open Knowledge Format — formato aberto de conhecimento"></figure>
@@ -226,7 +226,7 @@ path/to/bundle/
   <h2>O que precisa estar no lugar</h2>
   <p class="sub">Só para rodar o agente de referência. Para <em>ler</em> ou <em>escrever</em> OKF à mêo, nada disso é necessário — é markdown.</p>
   <div class="grid g3">
-    <div class="card"><h3>Python 3.11+</h3><p>O pacote <code>reference-agent</code> vive em <code>okf/</code> e instala em venv.</p><pre><span class="k">python3.13 -m venv .venv</span></pre></div>
+    <div class="card"><h3>Python 3.11+</h3><p>O pacote <code>reference-agent</code> vive em <code>arckhe-okf/</code> e instala em venv.</p><pre><span class="k">python3.13 -m venv .venv</span></pre></div>
     <div class="card"><h3>BigQuery</h3><p>Datasets públicos sêo legíveis, mas os bytes lidos sêo cobrados no seu projeto.</p><pre><span class="k">gcloud auth application-default login</span>
 <span class="k">gcloud config set project</span> <span class="s">&lt;id&gt;</span></pre></div>
     <div class="card"><h3>Gemini</h3><p>Via AI Studio ou Vertex AI.</p><pre><span class="k">export</span> GEMINI_API_KEY=<span class="s">...</span>
@@ -240,7 +240,7 @@ path/to/bundle/
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de uso · passo a passo</span>
   <h2>Produzir e consumir um bundle</h2>
-  <p class="sub">Todos os comandos rodam a partir da pasta <code>okf/</code> do repositório.</p>
+  <p class="sub">Todos os comandos rodam a partir da pasta <code>arckhe-okf/</code> do repositório.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Instalar</h3>
@@ -295,7 +295,7 @@ path/to/bundle/
 <section id="exemplos"><div class="wrap">
   <span class="chip">Bundles &amp; toolbox</span>
   <h2>OKF na prática</h2>
-  <p class="sub">Cada <em>sample</em> em <code>okf/samples/</code> traz a receita (seeds + comando <code>enrich</code> exato) e o bundle produzido, versionado em <code>okf/bundles/</code> com o <code>viz.html</code> ao lado.</p>
+  <p class="sub">Cada <em>sample</em> em <code>arckhe-okf/samples/</code> traz a receita (seeds + comando <code>enrich</code> exato) e o bundle produzido, versionado em <code>arckhe-okf/bundles/</code> com o <code>viz.html</code> ao lado.</p>
   <div class="grid g4">
     <div class="card"><h3>🛒 ga4</h3><p>GA4 Google Merchandise Store — dataset público de e-commerce, semeado com a documentaçêo canônica do GA4 BigQuery Export.</p></div>
     <div class="card"><h3>💬 stackoverflow</h3><p>Espelho do Stack Exchange Data Dump. Exercita enriquecimento multi-conceito a partir de páginas de doc transversais.</p></div>

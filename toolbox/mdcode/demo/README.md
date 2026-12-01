@@ -123,7 +123,7 @@ bun cleanup.ts
 This demo demonstrates publishing an [Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf)
 wiki bundle (a directory of markdown files with YAML frontmatter) into a
 Knowledge Catalog EntryGroup via the Documents Layout. The bundle in
-`okf/catalog/` is a GA4 sample with indexes, references, a dataset, and a
+`arckhe-okf/catalog/` is a GA4 sample with indexes, references, a dataset, and a
 table, 14 markdown files in total. The Documents Layout maps each `.md`
 file to an entry whose name is derived from the file path, with the
 markdown body stored on the `dataplex-types.global.overview` aspect.
