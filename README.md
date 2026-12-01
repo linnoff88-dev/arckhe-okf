@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 ﻿# Knowledge Catalog
 
 <div align="center">
