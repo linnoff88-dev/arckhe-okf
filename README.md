@@ -1,21 +1,15 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-okf — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-okf/)
 
-﻿# Knowledge Catalog
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# Knowledge Catalog
 
 [Knowledge Catalog](https://cloud.google.com/products/knowledge-catalog) (formerly Dataplex), is an AI-powered data catalog and metadata management platform. It provides a dynamic knowledge graph of all your data, structured and unstructured, to provide semantics and business context to AI agents
 
 This repository features tools, agents, and samples that demonstrate Knowledge Catalog features, and building context management, enrichment and retrieval solutions.
 
 
-## ðŸ“– Guia de uso
+## 📖 Guia de uso
 
-Guia completo (landing + passo a passo do Open Knowledge Format): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo do Open Knowledge Format): **https://linnoff88-dev.github.io/arckhe-okf/guia/**
 
 
 ## Getting Started
@@ -36,10 +30,3 @@ All solutions within this repository are provided under the [Apache 2.0](https:/
 ## Disclaimer
 
 This repository and its contents are not an official Google product.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>

@@ -112,7 +112,7 @@ dl.frontmatter a { color: #2563eb; word-break: break-all; }
   border: 1px solid transparent;
 }
 .badge.status-stable { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
-.badge.status-draft { background: #fefce8; color: #a16207; border-color: #fde68a; }
+.badge.status-draft { background: #fefce8; color: #6C67BD; border-color: #AA85B1; }
 .badge.status-deprecated { background: #f1f5f9; color: #64748b; border-color: #cbd5e1; text-decoration: line-through; }
 .badge.trust-unverified { background: #f1f5f9; color: #64748b; border-color: #cbd5e1; }
 .badge.trust-machine-confirmed { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }

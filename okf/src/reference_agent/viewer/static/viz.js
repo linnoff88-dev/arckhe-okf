@@ -63,7 +63,7 @@
         selector: "node:selected",
         style: {
           "border-width": 3,
-          "border-color": "#f59e0b",
+          "border-color": "#6C67BD",
         },
       },
       {
@@ -80,8 +80,8 @@
       {
         selector: "edge:selected",
         style: {
-          "line-color": "#f59e0b",
-          "target-arrow-color": "#f59e0b",
+          "line-color": "#6C67BD",
+          "target-arrow-color": "#6C67BD",
           "width": 2.5,
         },
       },
