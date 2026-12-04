@@ -48,6 +48,6 @@ Any Attested Computation whose `sources` cites this policy MUST use all four COG
 
 # Cited by
 
-- [`metrics/gross-margin`](/metrics/gross-margin.md) — current gross-margin metric implements this standard
-- [`metrics/gross-margin-legacy`](/metrics/gross-margin-legacy.md) — deprecated metric, superseded by the definition this standard authorizes
-- [`computations/gross-margin-period`](/computations/gross-margin-period.md) — sanctioned SQL implements the four COGS components defined here
+- [`metrics/gross-margin`](/) — current gross-margin metric implements this standard
+- [`metrics/gross-margin-legacy`](/) — deprecated metric, superseded by the definition this standard authorizes
+- [`computations/gross-margin-period`](/) — sanctioned SQL implements the four COGS components defined here

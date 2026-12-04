@@ -174,7 +174,7 @@ one shape.
   edges drawn from each cross-link in the markdown bodies.
 - A **detail panel** for the selected concept showing its frontmatter
   (description, resource link, tags) and its rendered markdown body —
-  with internal `[…](/path/to/concept.md)` links rewired to navigate
+  with internal `[…](/)` links rewired to navigate
   within the viewer instead of following the path.
 - A **"Cited by" backlinks** list under each concept (computed from the
   reverse of the link graph).

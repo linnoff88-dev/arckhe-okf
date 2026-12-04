@@ -241,13 +241,13 @@ generated: { by: reference_agent/gemini-2.5-pro, at: 2026-05-28T14:30:00Z }
 | Column        | Type      | Description                              |
 |---------------|-----------|------------------------------------------|
 | `order_id`    | STRING    | Globally unique order identifier.        |
-| `customer_id` | STRING    | Foreign key into [customers](/tables/customers.md). |
+| `customer_id` | STRING    | Foreign key into [customers](/). |
 | `total_usd`   | NUMERIC   | Order total in US dollars.               |
 | `placed_at`   | TIMESTAMP | When the customer submitted the order.   |
 
 # Joins
 
-Joined with [customers](/tables/customers.md) on `customer_id`.
+Joined with [customers](/) on `customer_id`.
 ```
 
 ### 4.4 Example: a concept not bound to a resource
@@ -264,7 +264,7 @@ generated: { by: human:ahormati, at: 2026-04-12T09:00:00Z }
 # Trigger
 
 A freshness alert fires when `orders` lags more than 30 minutes behind its
-expected SLA. See the [orders table](/tables/orders.md).
+expected SLA. See the [orders table](/).
 
 # Steps
 
@@ -443,13 +443,13 @@ forms are supported:
   when documents are moved within their subdirectory.
 
   ```markdown
-  See the [customers table](/tables/customers.md) for the join key.
+  See the [customers table](/) for the join key.
   ```
 
 - **Relative:** a standard markdown relative path.
 
   ```markdown
-  See the [neighboring concept](./other.md).
+  See the [neighboring concept](https://linnoff88-dev.github.io/arckhe-okf/).
   ```
 
 A link from concept A to concept B asserts a *relationship*. The specific
@@ -471,7 +471,7 @@ case it is not a path. Each path-valued field accepts:
 
 - an absolute URL (for example `https://...`),
 - a bundle-relative path beginning with `/`, or
-- a relative path (for example `../computations/revenue.md`).
+- a relative path (for example `https://linnoff88-dev.github.io/arckhe-okf/`).
 
 ### 6.3 The `references/` convention
 
@@ -513,12 +513,12 @@ sections, each grouping concepts under a heading:
 ```markdown
 # Section / Group Heading
 
-* [Title 1](relative-url-1) - short description of item 1
-* [Title 2](relative-url-2) - short description of item 2
+* [Title 1](https://linnoff88-dev.github.io/arckhe-okf/) - short description of item 1
+* [Title 2](https://linnoff88-dev.github.io/arckhe-okf/) - short description of item 2
 
 # Another Section
 
-* [Subdirectory](subdir/) - short description of the subdirectory
+* [Subdirectory](https://linnoff88-dev.github.io/arckhe-okf/) - short description of the subdirectory
 ```
 
 Entries SHOULD include the description from the linked concept's
@@ -537,8 +537,8 @@ date-grouped entries, newest first:
 # Directory Update Log
 
 ## 2026-05-22
-* **Update**: Added a BigQuery table reference for [Customer Metrics](/tables/customer-metrics.md).
-* **Creation**: Established the [Dataplex Playbook](/playbooks/dataplex.md).
+* **Update**: Added a BigQuery table reference for [Customer Metrics](/).
+* **Creation**: Established the [Dataplex Playbook](/).
 
 ## 2026-05-15
 * **Initialization**: Created foundational directory structure.
@@ -685,7 +685,7 @@ generated: { by: reference_agent/gemini-2.5-pro, at: 2026-06-20T22:53:05Z }
 # Definition
 
 Recognized revenue sums `amount` over rows booked to the fiscal year,
-computed by [the revenue computation](../computations/revenue.md).
+computed by [the revenue computation](https://linnoff88-dev.github.io/arckhe-okf/).
 ```
 
 Because each computation is its own concept, revenue can be fresh while
@@ -905,8 +905,8 @@ sources:
 ---
 
 # Definition
-The income statement reports [revenue](../computations/revenue.md) and
-[gross profit](../computations/profit.md) for a fiscal year, per the FP&A
+The income statement reports [revenue](https://linnoff88-dev.github.io/arckhe-okf/) and
+[gross profit](https://linnoff88-dev.github.io/arckhe-okf/) for a fiscal year, per the FP&A
 reporting handbook.[^fpa-handbook] Each figure is produced by a sanctioned,
 attestable computation; this concept only narrates them.
 
