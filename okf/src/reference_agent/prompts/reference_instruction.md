@@ -81,9 +81,9 @@ correctly when the bundle is browsed as plain files (e.g. on GitHub).
 The list of available targets comes from `list_concepts()` (workflow
 step 4). Examples, written from a doc at `tables/<this_table>.md`:
 
-- Sibling table: `[users](https://linnoff88-dev.github.io/arckhe-okf/)`
-- Parent dataset from a table: `[dataset](https://linnoff88-dev.github.io/arckhe-okf/)`
-- Reference doc: `[event parameters](https://linnoff88-dev.github.io/arckhe-okf/)`
+- Sibling table: `[users](https://linnoff88-dev.github.io/arckhe-okf/guia/)`
+- Parent dataset from a table: `[dataset](https://linnoff88-dev.github.io/arckhe-okf/guia/)`
+- Reference doc: `[event parameters](https://linnoff88-dev.github.io/arckhe-okf/guia/)`
 
 Rules:
 

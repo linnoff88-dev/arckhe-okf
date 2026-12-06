@@ -69,7 +69,7 @@ The user message contains:
      cross-link from each related primary doc with a markdown link
      written **relative to the linking doc's directory**, e.g. from a
      `tables/<slug>.md` doc:
-     `[Event parameters reference](https://linnoff88-dev.github.io/arckhe-okf/)`.
+     `[Event parameters reference](https://linnoff88-dev.github.io/arckhe-okf/guia/)`.
 
      When in doubt, **skip**. A bundle with zero `references/` docs is
      fine; a bundle full of `references/overview` and
@@ -196,7 +196,7 @@ shape are non-negotiable:
     section (added **after** the existing headings, per the augmentation
     rules) containing one bullet per metric, using a link **relative to
     the table doc's directory** — from `tables/events_.md` that is
-    `- [Daily active users](https://linnoff88-dev.github.io/arckhe-okf/) — DISTINCT user_pseudo_id per day.`
+    `- [Daily active users](https://linnoff88-dev.github.io/arckhe-okf/guia/) — DISTINCT user_pseudo_id per day.`
     (never an absolute `/references/...` path). Do **not** duplicate the
     SQL in the table doc; the reference owns it.
   - This augmentation **will** trip the `# Schema` guard if you drop
@@ -237,7 +237,7 @@ shape are non-negotiable:
     (`read_existing_doc` then `write_concept_doc`) with a `# Joins`
     top-level section containing a one-line link written **relative to
     that doc's directory** — from `tables/events_.md` that is
-    `- [users](https://linnoff88-dev.github.io/arckhe-okf/) — join on user_pseudo_id to attach user attributes to events.`
+    `- [users](https://linnoff88-dev.github.io/arckhe-okf/guia/) — join on user_pseudo_id to attach user attributes to events.`
     (never an absolute `/references/...` path). If the augmentation trips
     the `# Schema` guard, follow augmentation rule 4 and retry; do not
     abandon the back-link.

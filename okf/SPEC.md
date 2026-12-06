@@ -449,7 +449,7 @@ forms are supported:
 - **Relative:** a standard markdown relative path.
 
   ```markdown
-  See the [neighboring concept](https://linnoff88-dev.github.io/arckhe-okf/).
+  See the [neighboring concept](https://linnoff88-dev.github.io/arckhe-okf/guia/).
   ```
 
 A link from concept A to concept B asserts a *relationship*. The specific
@@ -471,7 +471,7 @@ case it is not a path. Each path-valued field accepts:
 
 - an absolute URL (for example `https://...`),
 - a bundle-relative path beginning with `/`, or
-- a relative path (for example `https://linnoff88-dev.github.io/arckhe-okf/`).
+- a relative path (for example `https://linnoff88-dev.github.io/arckhe-okf/guia/`).
 
 ### 6.3 The `references/` convention
 
@@ -513,12 +513,12 @@ sections, each grouping concepts under a heading:
 ```markdown
 # Section / Group Heading
 
-* [Title 1](https://linnoff88-dev.github.io/arckhe-okf/) - short description of item 1
-* [Title 2](https://linnoff88-dev.github.io/arckhe-okf/) - short description of item 2
+* [Title 1](https://linnoff88-dev.github.io/arckhe-okf/guia/) - short description of item 1
+* [Title 2](https://linnoff88-dev.github.io/arckhe-okf/guia/) - short description of item 2
 
 # Another Section
 
-* [Subdirectory](https://linnoff88-dev.github.io/arckhe-okf/) - short description of the subdirectory
+* [Subdirectory](https://linnoff88-dev.github.io/arckhe-okf/guia/) - short description of the subdirectory
 ```
 
 Entries SHOULD include the description from the linked concept's
@@ -685,7 +685,7 @@ generated: { by: reference_agent/gemini-2.5-pro, at: 2026-06-20T22:53:05Z }
 # Definition
 
 Recognized revenue sums `amount` over rows booked to the fiscal year,
-computed by [the revenue computation](https://linnoff88-dev.github.io/arckhe-okf/).
+computed by [the revenue computation](https://linnoff88-dev.github.io/arckhe-okf/guia/).
 ```
 
 Because each computation is its own concept, revenue can be fresh while
@@ -905,8 +905,8 @@ sources:
 ---
 
 # Definition
-The income statement reports [revenue](https://linnoff88-dev.github.io/arckhe-okf/) and
-[gross profit](https://linnoff88-dev.github.io/arckhe-okf/) for a fiscal year, per the FP&A
+The income statement reports [revenue](https://linnoff88-dev.github.io/arckhe-okf/guia/) and
+[gross profit](https://linnoff88-dev.github.io/arckhe-okf/guia/) for a fiscal year, per the FP&A
 reporting handbook.[^fpa-handbook] Each figure is produced by a sanctioned,
 attestable computation; this concept only narrates them.
 
